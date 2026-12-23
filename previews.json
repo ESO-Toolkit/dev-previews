@@ -963,11 +963,5 @@
     "title": "fix(build-leaderboard): make empty bosses diagnosable and add Xoryn",
     "branch": "claude/lucent-citadel-builds",
     "updatedAt": "2026-12-22T22:55:16Z"
-  },
-  {
-    "pr": 1676,
-    "title": "deps: refresh lockfile to clear the failing npm audit check",
-    "branch": "claude/audit-lockfile-refresh",
-    "updatedAt": "2026-12-23T02:23:00Z"
   }
 ]
