@@ -957,11 +957,5 @@
     "title": "feat(replay): add gallery and replay previews for 28 NPC drafts",
     "branch": "t3code/continue-replay-model-workflow",
     "updatedAt": "2026-10-05T06:53:01Z"
-  },
-  {
-    "pr": 1675,
-    "title": "fix(build-leaderboard): make empty bosses diagnosable and add Xoryn",
-    "branch": "claude/lucent-citadel-builds",
-    "updatedAt": "2026-12-23T03:11:35Z"
   }
 ]
